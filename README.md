@@ -1,52 +1,40 @@
-# 👨🏽‍💻 Pedro Soares
+<img src="./profile/header.svg" width="100%" alt="Pedro Soares" />
 
-Me chamo Pedro Henrique Nunes Soares, tenho 19 anos e sou natural de Minas Gerais. Atualmente estou cursando Ciências da Computação na UCB.
+<br>
 
-<p align="left">
-  <a href="https://github.com/pedronunesph?tab=repositories&sort=stargazers">
-    <img 
-      alt="Total de estrelas" 
-      title="Total de estrelas GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/stars/pedronunesph?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-    />
-  </a>
-  <a href="https://github.com/pedronunesph?tab=followers">
-    <img 
-      alt="Seguidores" 
-      title="Me siga no GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/followers/pedronunesph?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-    />
-  </a>
-  <a href="https://www.linkedin.com/in/pedro-soares-857a75367">
-    <img 
-      alt="LinkedIn" 
-      title="Me siga no LinkedIn" 
-      src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-    />
-  </a>
-</p>
+Sou o Pedro Henrique, tenho 19 anos e sou de Minas Gerais. Trabalho com TI na Chuá Distribuidora e curso Ciência da Computação na UCB.
 
----
-
-## 🤖 Linguagens e Tecnologias
-
-<p align="left">
-  <img alt="HTML" title="HTML" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS" title="CSS" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="PHP" title="PHP" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-</p>
-
----
-
-## 📊 Estatísticas
+No dia a dia mexo com PHP, TOTVS Protheus e Oracle. Fora do código, sou cruzeirense.
 
 <p align="center">
-  <img
-    height="180em"
-    src="https://readme-stats-pedronunesph.vercel.app/api?username=pedronunesph&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
-  />
-  <img
-    height="180em"
-    src="https://readme-stats-pedronunesph.vercel.app/api/top-langs/?username=pedronunesph&theme=tokyonight&layout=compact&langs_count=9&custom_title=Tecnologias&count_private=true"
-  />
+  <a href="https://www.linkedin.com/in/pedro-soares-857a75367"><img src="./profile/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/phxz.66"><img src="./profile/instagram.svg" alt="Instagram" /></a>
 </p>
+
+<img src="./profile/perfil.svg" width="100%" alt="Perfil em AdvPL" />
+
+<img src="./profile/numeros.svg" width="100%" alt="Números do GitHub" />
+
+<!--anos-->
+<details name="ano" open>
+<summary><kbd>&nbsp;&nbsp;<b>2026</b>&nbsp;&nbsp;</kbd>&nbsp; 197 contribuições</summary>
+<br>
+<img src="./profile/calendario.svg" width="100%" alt="Contribuições em 2026" />
+</details>
+<details name="ano">
+<summary><kbd>&nbsp;&nbsp;<b>2025</b>&nbsp;&nbsp;</kbd>&nbsp; 70 contribuições</summary>
+<br>
+<img src="./profile/calendario-2025.svg" width="100%" alt="Contribuições em 2025" />
+</details>
+<details name="ano">
+<summary><kbd>&nbsp;&nbsp;<b>2024</b>&nbsp;&nbsp;</kbd>&nbsp; 6 contribuições</summary>
+<br>
+<img src="./profile/calendario-2024.svg" width="100%" alt="Contribuições em 2024" />
+</details>
+<!--/anos-->
+
+<img src="./profile/stack.svg" width="100%" alt="Stack" />
+
+<img src="./profile/linguagens.svg" width="100%" alt="Linguagens" />
+
+**Projeto em destaque:** [Ateliê do Bordado](https://www.ateliedobordado.com.br/), site de um ateliê de Governador Valadares ([código](https://github.com/pedronunesph/atelie-dos-bordados)).
