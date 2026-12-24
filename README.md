@@ -2,9 +2,9 @@
 
 <br>
 
-Sou o Pedro Henrique, tenho 19 anos e sou de Minas Gerais. Trabalho com TI na Chuá Distribuidora e curso Ciência da Computação na UCB.
+Sou o Pedro Henrique, tenho 20 anos e sou de Minas Gerais. Atuo como Assitente de TI na Chuá Distribuidora e curso Ciência da Computação na UCB.
 
-No dia a dia mexo com PHP, TOTVS Protheus e Oracle. Fora do código, sou cruzeirense.
+No dia a dia mexo com PHP, TOTVS Protheus e Oracle.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pedro-soares-857a75367"><img src="./profile/linkedin.svg" alt="LinkedIn" /></a>
@@ -37,4 +37,3 @@ No dia a dia mexo com PHP, TOTVS Protheus e Oracle. Fora do código, sou cruzeir
 
 <img src="./profile/linguagens.svg" width="100%" alt="Linguagens" />
 
-**Projeto em destaque:** [Ateliê do Bordado](https://www.ateliedobordado.com.br/), site de um ateliê de Governador Valadares ([código](https://github.com/pedronunesph/atelie-dos-bordados)).
