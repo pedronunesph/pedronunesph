@@ -17,7 +17,7 @@ No dia a dia mexo com PHP, TOTVS Protheus e Oracle. Fora do código, sou cruzeir
 
 <!--anos-->
 <details name="ano" open>
-<summary><kbd>&nbsp;&nbsp;<b>2026</b>&nbsp;&nbsp;</kbd>&nbsp; 197 contribuições</summary>
+<summary><kbd>&nbsp;&nbsp;<b>2026</b>&nbsp;&nbsp;</kbd>&nbsp; 199 contribuições</summary>
 <br>
 <img src="./profile/calendario.svg" width="100%" alt="Contribuições em 2026" />
 </details>
