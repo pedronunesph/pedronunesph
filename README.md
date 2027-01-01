@@ -17,9 +17,14 @@ No dia a dia mexo com PHP, TOTVS Protheus e Oracle.
 
 <!--anos-->
 <details name="ano" open>
+<summary><kbd>&nbsp;&nbsp;<b>2027</b>&nbsp;&nbsp;</kbd>&nbsp; 199 contribuições</summary>
+<br>
+<img src="./profile/calendario.svg" width="100%" alt="Contribuições em 2027" />
+</details>
+<details name="ano">
 <summary><kbd>&nbsp;&nbsp;<b>2026</b>&nbsp;&nbsp;</kbd>&nbsp; 199 contribuições</summary>
 <br>
-<img src="./profile/calendario.svg" width="100%" alt="Contribuições em 2026" />
+<img src="./profile/calendario-2026.svg" width="100%" alt="Contribuições em 2026" />
 </details>
 <details name="ano">
 <summary><kbd>&nbsp;&nbsp;<b>2025</b>&nbsp;&nbsp;</kbd>&nbsp; 70 contribuições</summary>
